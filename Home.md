@@ -1,7 +1,6 @@
 Welcome to the venue-ios wiki!
 
 ##How to Build
----------------
 Venue for iOS needs a few prerequisites to get things built.
 1. Have a Mac.  There is no way around this.
 2. Install Xcode and the Xcode command line tools.
